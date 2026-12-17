@@ -68,7 +68,7 @@ const catalog = {
           "grams": 125,
           "price_usd": 100,
           "per_100g_usd": 80,
-          "in_stock": false,
+          "in_stock": true,
           "wholesale": false,
           "stock_left": null
         },
@@ -78,7 +78,7 @@ const catalog = {
           "grams": 250,
           "price_usd": 180,
           "per_100g_usd": 72,
-          "in_stock": false,
+          "in_stock": true,
           "wholesale": false,
           "stock_left": null
         },
@@ -88,7 +88,7 @@ const catalog = {
           "grams": 500,
           "price_usd": 350,
           "per_100g_usd": 70,
-          "in_stock": false,
+          "in_stock": true,
           "wholesale": false,
           "stock_left": null
         },
@@ -132,16 +132,6 @@ const catalog = {
           "grams": 250,
           "price_usd": 240,
           "per_100g_usd": 96,
-          "in_stock": false,
-          "wholesale": false,
-          "stock_left": null
-        },
-        {
-          "key": "hackleback-500",
-          "label": "500 g",
-          "grams": 500,
-          "price_usd": 450,
-          "per_100g_usd": 90,
           "in_stock": false,
           "wholesale": false,
           "stock_left": null
@@ -444,8 +434,8 @@ const catalog = {
           "key": "chum-113",
           "label": "4 oz (113 g)",
           "grams": 113,
-          "price_usd": 25,
-          "per_100g_usd": 22,
+          "price_usd": 35,
+          "per_100g_usd": 31,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
@@ -454,8 +444,8 @@ const catalog = {
           "key": "chum-225",
           "label": "8 oz (225 g)",
           "grams": 225,
-          "price_usd": 45,
-          "per_100g_usd": 20,
+          "price_usd": 62,
+          "per_100g_usd": 28,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
@@ -464,8 +454,8 @@ const catalog = {
           "key": "chum-454",
           "label": "1 lb (454 g)",
           "grams": 454,
-          "price_usd": 85,
-          "per_100g_usd": 19,
+          "price_usd": 125,
+          "per_100g_usd": 28,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
@@ -488,8 +478,8 @@ const catalog = {
           "key": "gold-chum-500",
           "label": "1.1 lb (500 g)",
           "grams": 500,
-          "price_usd": 100,
-          "per_100g_usd": 20,
+          "price_usd": 150,
+          "per_100g_usd": 30,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
@@ -505,16 +495,16 @@ const catalog = {
       "taste": "mild, tender grain, a light cure",
       "colour": "light orange",
       "good_for": "an everyday table",
-      "description": "Smaller, softer grain than chum and a mild, gently salted taste. Wild fish. Out of stock at the moment — leave a free pre-order and we'll tell you when it lands.",
+      "description": "Smaller, softer grain than chum and a mild, gently salted taste. Wild Alaskan fish. The 8 oz glass jar is sold out at the moment — you can leave a free pre-order for it.",
       "restock": null,
       "sizes": [
         {
           "key": "pink-113",
           "label": "4 oz (113 g)",
           "grams": 113,
-          "price_usd": 22,
-          "per_100g_usd": 19,
-          "in_stock": false,
+          "price_usd": 30,
+          "per_100g_usd": 27,
+          "in_stock": true,
           "wholesale": false,
           "stock_left": null
         },
@@ -522,8 +512,8 @@ const catalog = {
           "key": "pink-225",
           "label": "8 oz (225 g)",
           "grams": 225,
-          "price_usd": 40,
-          "per_100g_usd": 18,
+          "price_usd": 55,
+          "per_100g_usd": 24,
           "in_stock": false,
           "wholesale": false,
           "stock_left": null
@@ -532,9 +522,9 @@ const catalog = {
           "key": "pink-454",
           "label": "1 lb (454 g)",
           "grams": 454,
-          "price_usd": 75,
-          "per_100g_usd": 17,
-          "in_stock": false,
+          "price_usd": 110,
+          "per_100g_usd": 24,
+          "in_stock": true,
           "wholesale": false,
           "stock_left": null
         }
