@@ -508,3 +508,9 @@ textarea{resize:vertical}
 @media (prefers-reduced-motion:reduce){
   .shot img{transition:none}
 }
+
+/* дата сверки остатков */
+.stock-checked{
+  margin:-6px 0 22px;font-size:.9rem;line-height:1.5;
+  color:var(--muted,#9fb0c0);
+}

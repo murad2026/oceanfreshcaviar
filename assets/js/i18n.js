@@ -3,6 +3,8 @@ const I18N = {
   ru: {
     "lang.other": "EN",
     "meta.title": "Ocean Fresh Caviar — чёрная и красная икра, Бостон",
+    "stock.checked": "Наличие подтверждено",
+    "stock.lead": "Отправляем в течение 1–3 рабочих дней после подтверждения заказа.",
     "gallery.title": "Как это выглядит на самом деле",
     "gallery.lead": "Наши собственные снимки — не студия и не сток. Как собираем, как везём, как приходит.",
     "meta.desc": "Чёрная осетровая и красная лососёвая икра. Бесплатная курьерская доставка внутри I-495, экспресс-отправка по стране в термоупаковке.",
@@ -156,6 +158,8 @@ const I18N = {
   en: {
     "lang.other": "RU",
     "meta.title": "Ocean Fresh Caviar — Sturgeon & Salmon Caviar, Boston",
+    "stock.checked": "Stock confirmed",
+    "stock.lead": "We dispatch within 1–3 business days of confirming your order.",
     "gallery.title": "What it actually looks like",
     "gallery.lead": "Our own photographs — no studio, no stock. How we pack it, how it travels, how it arrives.",
     "meta.desc": "Black sturgeon and red salmon caviar in Boston. Free courier delivery inside I-495, express shipping nationwide in insulated packaging.",

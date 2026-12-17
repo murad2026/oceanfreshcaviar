@@ -35,6 +35,7 @@
       if (cur) sel.value = cur;
     }
     renderSeason();
+    renderStockChecked();
     renderProducts();
     renderCompare();
     renderCart();
@@ -110,6 +111,25 @@
     document.dispatchEvent(new CustomEvent("ofc:cart", { detail: cartSnapshot() }));
   }
 
+  /* Дата сверки остатков с поставщиком. Метка «в наличии» без даты врёт
+     молча — именно так и случилось. С датой видно, когда данные устарели,
+     и покупателю, и нам. */
+  function renderStockChecked() {
+    const el = document.getElementById("stockChecked");
+    if (!el) return;
+    const d = CONFIG.stockCheckedOn;
+    if (!d) {
+      el.hidden = true;
+      return;
+    }
+    const when = new Date(d + "T12:00:00").toLocaleDateString(lang === "ru" ? "ru-RU" : "en-GB", {
+      day: "numeric",
+      month: "long",
+    });
+    el.textContent = `${t("stock.checked")} ${when}. ${t("stock.lead")}`;
+    el.hidden = false;
+  }
+
   /* ---------- сезон ---------- */
   function renderSeason() {
     const box = document.getElementById("seasonBox");
@@ -130,12 +150,15 @@
       if (title) title.textContent = t("season.title");
     } else {
       /* Заголовок тоже переключаем: иначе после даты сбора он обещает
-         будущее событие, которое уже прошло, и спорит с подписью. */
+         будущее событие, которое уже прошло. А правую колонку прячем —
+         считать нечего, и её подпись лишь повторяла бы заголовок. */
       num.textContent = "";
-      label.textContent = t("season.over");
+      label.textContent = "";
       if (title) title.textContent = t("season.titleOver");
     }
     box.classList.toggle("is-over", days <= 0);
+    const count = box.querySelector(".season-count");
+    if (count) count.hidden = days <= 0;
   }
 
   /* ---------- рендер товара ---------- */
