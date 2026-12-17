@@ -111,9 +111,9 @@ const CONFIG = {
         en: "Large grain and a soft, creamy taste with a long finish. Kaluga is often put next to beluga — in grain size and character it is the closest thing to it.",
       },
       variants: [
-        { grams: 125,  price: 150, inStock: true },
-        { grams: 250,  price: 280, inStock: true },
-        { grams: 500,  price: 500, inStock: true },
+        { grams: 125,  price: 180, inStock: true },
+        { grams: 250,  price: 330, inStock: true },
+        { grams: 500,  price: 650, inStock: true },
         { grams: 1000, price: 0,   inStock: false, wholesale: true },
       ],
     },

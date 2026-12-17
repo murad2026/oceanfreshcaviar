@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-18",
+  "updated": "2026-12-17",
   "season": {
     "show": true,
     "harvestEnds": "2026-10-20"
@@ -158,8 +158,8 @@
           "key": "kaluga-125",
           "label": "125 g",
           "grams": 125,
-          "price_usd": 150,
-          "per_100g_usd": 120,
+          "price_usd": 180,
+          "per_100g_usd": 144,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
@@ -168,8 +168,8 @@
           "key": "kaluga-250",
           "label": "250 g",
           "grams": 250,
-          "price_usd": 280,
-          "per_100g_usd": 112,
+          "price_usd": 330,
+          "per_100g_usd": 132,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
@@ -178,8 +178,8 @@
           "key": "kaluga-500",
           "label": "500 g",
           "grams": 500,
-          "price_usd": 500,
-          "per_100g_usd": 100,
+          "price_usd": 650,
+          "per_100g_usd": 130,
           "in_stock": true,
           "wholesale": false,
           "stock_left": null
