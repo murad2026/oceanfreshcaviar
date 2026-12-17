@@ -60,7 +60,7 @@ const catalog = {
       "colour": "steel grey",
       "good_for": "a first taste, and feeding a crowd",
       "description": "Even, medium, steel-grey grain and a soft flavour with no sharp edge. The gentlest introduction to black caviar, and the sensible pick when you need volume.",
-      "restock": "back in October",
+      "restock": null,
       "sizes": [
         {
           "key": "paddlefish-125",
@@ -114,7 +114,7 @@ const catalog = {
       "colour": "dark grey, nearly black",
       "good_for": "those who like a bold flavour",
       "description": "Small dark grain and a rich, faintly nutty flavour. Wild American fish, with noticeably more character than farmed roe.",
-      "restock": "back in October",
+      "restock": null,
       "sizes": [
         {
           "key": "hackleback-125",
@@ -168,7 +168,7 @@ const catalog = {
       "colour": "dark grey with bronze",
       "good_for": "when you want beluga, at a fair price",
       "description": "Large grain and a soft, creamy taste with a long finish. Kaluga is often put next to beluga — in grain size and character it is the closest thing to it.",
-      "restock": null,
+      "restock": "next delivery 24 December",
       "sizes": [
         {
           "key": "kaluga-125",
@@ -186,7 +186,7 @@ const catalog = {
           "grams": 250,
           "price_usd": 330,
           "per_100g_usd": 132,
-          "in_stock": true,
+          "in_stock": false,
           "wholesale": false,
           "stock_left": null
         },
@@ -196,7 +196,7 @@ const catalog = {
           "grams": 500,
           "price_usd": 650,
           "per_100g_usd": 130,
-          "in_stock": true,
+          "in_stock": false,
           "wholesale": false,
           "stock_left": null
         },

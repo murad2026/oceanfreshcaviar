@@ -42,10 +42,6 @@ const CONFIG = {
   products: [
     {
       id: "paddlefish",
-      /* Когда ждём обратно. Пишется рядом с «Под предзаказ» — покупателю
-         срок говорит больше, чем сам факт отсутствия. Убрать, когда
-         позиция вернётся в наличие. */
-      restock: { ru: "ждём в октябре", en: "back in October" },
       profile: {
         color: { ru: "стально-серый", en: "steel grey" },
         taste: { ru: "мягкий, чуть землистый, без резкости", en: "soft, faintly earthy, no sharp edge" },
@@ -69,10 +65,6 @@ const CONFIG = {
     },
     {
       id: "hackleback",
-      /* Когда ждём обратно. Пишется рядом с «Под предзаказ» — покупателю
-         срок говорит больше, чем сам факт отсутствия. Убрать, когда
-         позиция вернётся в наличие. */
-      restock: { ru: "ждём в октябре", en: "back in October" },
       profile: {
         color: { ru: "тёмно-серый, почти чёрный", en: "dark grey, nearly black" },
         taste: { ru: "насыщенный, ореховый, с морской нотой", en: "rich and nutty with a note of the sea" },
@@ -96,6 +88,12 @@ const CONFIG = {
     },
     {
       id: "kaluga",
+      /* restock — когда ждём обратно. Пишется рядом с «Под предзаказ»:
+         срок покупателю говорит больше, чем сам факт отсутствия.
+         Убрать, когда позиция вернётся в наличие.
+         Крупных банок нет: у поставщика сейчас только 125 г.
+         Следующая поставка — 24 декабря. */
+      restock: { ru: "поставка 24 декабря", en: "next delivery 24 December" },
       profile: {
         color: { ru: "тёмно-серый с бронзой", en: "dark grey with bronze" },
         taste: { ru: "сливочный, мягкий, с длинным послевкусием", en: "creamy and soft with a long finish" },
@@ -112,8 +110,8 @@ const CONFIG = {
       },
       variants: [
         { grams: 125,  price: 180, inStock: true },
-        { grams: 250,  price: 330, inStock: true },
-        { grams: 500,  price: 650, inStock: true },
+        { grams: 250,  price: 330, inStock: false },
+        { grams: 500,  price: 650, inStock: false },
         { grams: 1000, price: 0,   inStock: false, wholesale: true },
       ],
     },
