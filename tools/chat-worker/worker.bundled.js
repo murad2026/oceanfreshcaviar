@@ -15,7 +15,7 @@
 
 /* каталог вшит при сборке — node tools/build-worker-bundle.js */
 const catalog = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "season": {
     "show": true,
     "harvestEnds": "2026-10-20"
