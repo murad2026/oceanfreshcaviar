@@ -44,6 +44,50 @@ push, и в разговор можно вмешаться руками в лю�
 `node tools/build-worker-bundle.js`, снова вставить файл в редактор
 Cloudflare и нажать Deploy.
 
+## Залить через API (так надёжнее)
+
+Копирование в редактор однажды молча не сработало, и воркер три месяца
+крутил сентябрьский каталог. Через API видно, встало или нет.
+
+Нужен токен Cloudflare: **My Profile → API Tokens → Create Token →
+Start from scratch**, одно разрешение `Account / Workers Scripts / Edit`,
+срок год. Положить в переменную `CF_TOKEN`.
+
+```bash
+node tools/build-chat-context.js
+node tools/build-worker-bundle.js
+
+curl -X PUT \
+  -H "Authorization: Bearer $CF_TOKEN" \
+  -F 'metadata={"main_module":"worker.js","compatibility_date":"2026-08-27","keep_bindings":["secret_text","plain_text"]};type=application/json' \
+  -F 'worker.js=@tools/chat-worker/worker.bundled.js;filename=worker.js;type=application/javascript+module' \
+  https://api.cloudflare.com/client/v4/accounts/<ACCOUNT_ID>/workers/scripts/oceanfresh-chat
+```
+
+Две тонкости, на которых легко споткнуться:
+
+- `filename=worker.js` обязателен. Cloudflare ищет модуль по имени файла,
+  а не по имени поля, и без этого отвечает `No such module: worker.js`.
+- `keep_bindings` обязателен. Без него заливка кода сотрёт все секреты —
+  ключ Anthropic, токены Crisp и Telegram, — и бот замолчит.
+
+Проверка — `/health`: поле `catalog_updated` должно совпасть с датой в
+`tools/chat-worker/catalog.json`. Если там дата старше, заливка не встала.
+
+### Секреты должны быть типа Secret
+
+`ANTHROPIC_API_KEY` одно время лежал типом `plain_text` и читался открытым
+текстом через API. Проверить все привязки:
+
+```bash
+curl -H "Authorization: Bearer $CF_TOKEN" \
+  https://api.cloudflare.com/client/v4/accounts/<ACCOUNT_ID>/workers/scripts/oceanfresh-chat/settings
+```
+
+Если у привязки есть поле `text` — значение видно всем, у кого есть доступ
+к панели. Так можно только `CRISP_WEBSITE_ID`: он и так лежит в исходнике
+страницы. Всё остальное должно быть `secret_text`.
+
 ## Развернуть из терминала (если есть Node.js)
 
 ```bash
